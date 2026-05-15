@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIRA Clinic - Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        
+        header {
+            background-color: #8b8b8b;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            width: 70px;
+            height: 70px;
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            background-color: #2d7a3e;
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #1f5630;
+        }
+
+       
+        .services-section {
+            padding: 40px 50px;
+            background-color: #e8e8e8;
+        }
+
+        .services-section h2 {
+            text-align: center;
+            font-size: 36px;
+            color: #2d7a3e;
+            margin-bottom: 40px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+
+        }
+        .service-grid:hover{
+                transition: 3s;
+        box-shadow: rgba(0,0,0,0.19);
+        background-color: antiquewhite;
+        }
+
+        .service-item {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,4,0.1);
+            text-align: center;
+        }
+
+        .service-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .service-item h3 {
+            font-size: 24px;
+            color: #2d7a3e;
+            margin-bottom: 10px;
+        }
+
+        .service-item p {
+            font-size: 16px;
+            color: #666;
+        }
+        .service-item:hover{
+            /* transition: 3s;
+        box-shadow: rgba(0,0,0,0.19);
+        background-color: antiquewhite; */
+        }
+.service-item button{
+    height: 30px;
+            width: 100px;
+            background-color: green; 
+}
+ .service-item button:hover{
+    color: #1f5630;
+    cursor: pointer;
+    
+ }       
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+       
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="KIRA Clinic Logo">
+        </div>
+        <nav>
+            <a href="index.html">home</a>
+            <a href="services.html">services</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="booking.html">BOOK APPOINTMENT</a>
+        </nav>
+    </header>
+
+    
+    <section class="services-section">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-item">
+                <img src="labbb.png" alt="Treatment">
+                <h3>TREATMENT</h3>
+                <p>Comprehensive medical treatment services for all your healthcare needs.</p>
+                <button class="btn-1">booknow</button>
+            </div>
+            <div class="service-item">
+                <img src="laboratory.png" alt="Laboratory">
+                <h3>LABORATORY</h3>
+                <p>State-of-the-art laboratory testing and diagnostics.</p>
+                <button class="btn-2">booknow</button>
+            </div>
+            <div class="service-item">
+                <img src="vaccine (2).png" alt="Vaccination">
+                <h3>VACCINATION</h3>
+                <p>Vaccination services to protect you and your family.</p>
+                <button class="btn-3">book now</button>
+            </div>
+            
+        </div>
+    </section>
+
+    
+    <footer>
+        <p>&copy; providing quality healthcare in nyagatare.</p>
+    </footer>
+</body>
+</html>
